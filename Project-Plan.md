@@ -1,5 +1,3 @@
-# Project Plan
-
 ## Periodogram Analysis
 First, create a function to look for peaks in a periodogram.
 
