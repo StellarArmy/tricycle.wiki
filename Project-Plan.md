@@ -1,19 +1,26 @@
-## Periodogram Analysis
-First, create a function to look for peaks in a periodogram.
+## Package Development
+Our first goal is to develop a package to retrieve and analyze the light curves.
 
-1. Make a periodogram.
-2. Identify peaks in periodogram.
+### `LightCurve` Class
+This class analyzes a light curve, and should contain at least the following methods.
+
+1. `cut_eclipses`
+    * Remove the eclipses from the light curve.
+2. `periodogram`
+    * Make a periodogram.
+
+### `RealBinary` Class
+This will create a `LightCurve` instance for a real EB system. This class will need to do the following.
+
+1. Retrieve the EB parameters for a given KIC.
+2. Retrieve the light curve for a given KIC. 
+
+***
 
 ## Candidate Identification
-Systematically search for EB systems with three distinct, non-harmonic peaks.
+Next, we will use the package to systematically search for candidate systems. We may want to write some additional code to help this process.
 
-1. **Create function to search Villanova EB database and return KIC numbers.**
-2. **Implement Ethan's Kepler database API.**
-3. Search for candidates.
+***
 
 ## Simulated Light Curves
-Simulate EB light curves to understand how well starspot signals can be recovered.
-
-1. **Create EB class.**
-2. **Create `make_lc` method.**
-3. Test periodogram analysis function.
+We will also apply the same package to simulated light curves to test our code and to understand what types of systems we can detect. 
