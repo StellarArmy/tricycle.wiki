@@ -1,0 +1,8 @@
+## Object-Oriented Programming
+We will be working on this project in an object-oriented approach. An example of an object in our case would be an eclipsing binary. The binary has attributes, such as an orbital period. We can also perform functions on the binary, such as plotting its light curve or making a periodogram. This [page](http://searchsoa.techtarget.com/definition/object-oriented-programming) provides some helpful background. For a Python-specific example, check out this [tutorial](http://www.tutorialspoint.com/python/python_classes_objects.htm).
+
+## PEP 8 Style Guidelines
+Python developers have established [style guidelines](https://www.python.org/dev/peps/pep-0008/) for writing code. This is the programming equivalent of style guides like MLA, APA, etc. that you may have used for writing essays. The idea is to create code that has a consistent format and is easy to read. The [PyCharm](https://www.jetbrains.com/pycharm/) integrated development environment (IDE) will automatically check that your code meets PEP 8 standards, and [other programs](https://pypi.python.org/pypi/pep8) are available as well.
+
+## Documentation
+Documenting code is a good habit to develop. Not only will it help someone else understand how to use your code, it will help *you* understand your own code if you haven't looked at it in a year, a month, or even a week. Docstrings explain what a piece of code (e.g. a function, class, etc.) does and how to use it. We will be following the [Numpy documentation guidelines](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt).
